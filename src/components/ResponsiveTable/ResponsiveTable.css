@@ -1,0 +1,58 @@
+.responsive-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.responsive-table-body-mobile {
+  width: 100%;
+  border-collapse: collapse;
+  > tr {
+    :hover {
+      background-color: #202020;
+    }
+    border-top: 1px solid #606060;
+    border-bottom: 1px solid #606060;
+    > td {
+      display: flex;
+      flex-direction: column;
+      padding: 10px 8px;
+      gap: 8px;
+    }
+  }
+}
+
+.responsive-table-row-mobile-columns {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.responsive-table-header {
+  text-align: left;
+  background-color: #404040;
+  border-top: 1px solid #606060;
+  > tr > th {
+    padding: 10px 8px;
+    cursor: pointer;
+  }
+}
+
+.responsive-table-sort-label {
+  padding-left: 8px;
+  font-size: small;
+  font-variant-caps: all-petite-caps;
+}
+
+.responsive-table-body {
+  :hover {
+    background-color: #202020;
+  }
+  border-bottom: 1px solid #606060;
+  > tr {
+    border-top: 1px solid #606060;
+    > td {
+      align-self: center;
+      padding: 10px 8px;
+    }
+  }
+}
